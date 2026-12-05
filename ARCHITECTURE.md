@@ -127,7 +127,33 @@ flowchart TB
 
 详见 [记忆酿造循环与自然记忆动力学](LIFECYCLE.md)。
 
-## 5. 实现中立与开放问题
+## 5. 生成性记忆与记忆考古
+
+认知适配不仅旨在减少历史文本注入，也旨在引导相关知识的激活、组合与主动查询。记忆可以改变认知起点，但不能锁死认知终点。
+
+```mermaid
+flowchart LR
+    E["经历与事实"] -->|"记忆酿造：形成可迁移认知"| C["内化认知"]
+    C -->|"记忆考古：结合线索重构"| H["历史重构候选"]
+    E --> A["档案与印象"]
+    A --> H
+    A -.->|"查证"| V["已验证事实"]
+    H -->|"证据充分时"| V
+    C -->|"生成性记忆"| N["新判断与行动"]
+    N -->|"产生新的经历"| E
+    classDef cognition fill:#D1FAE5,stroke:#0D9488,color:#134E4A
+    classDef archive fill:#E2E8F0,stroke:#64748B,color:#1E293B
+    classDef inference fill:#EDE9FE,stroke:#7C3AED,color:#4C1D95
+    class C,N cognition
+    class A,E archive
+    class H inference
+```
+
+生成性记忆利用内化认知构造新的答案，而非背诵成品。记忆考古利用认知、印象、档案和基础智力重构历史。重构候选与已验证事实必须区分；酿造与考古并非严格可逆。
+
+详见 [生成性记忆与记忆考古](MEMORY-ARCHAEOLOGY.md)。
+
+## 6. 实现中立与开放问题
 
 本项目定义记忆的职责和目标，不规定采用哪个基座、如何训练 LoRA、如何生成印象锚点，也不要求跨模型直接共享同一组权重。社区可以用不同技术实现同样的认知目标。
 
