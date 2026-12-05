@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="450" viewBox="0 0 840 450" role="img" aria-labelledby="title desc">
+<title id="title">Natural memory dynamics</title><desc id="desc">Illustrative trajectories: fading, strengthening, revival, and revision. No measured data.</desc>
+<rect width="840" height="450" rx="16" fill="#F8FAFC"/>
+<g font-family="Arial, sans-serif" fill="#1E293B">
+<text x="42" y="41" font-size="23" font-weight="bold">Natural Memory Dynamics</text>
+<text x="42" y="65" font-size="13" fill="#64748B">Conceptual trajectories · not measured data</text>
+<g stroke="#CBD5E1" stroke-width="1"><path d="M95 110H570 M95 165H570 M95 220H570 M95 275H570 M95 330H570" stroke-dasharray="4 5"/></g>
+<path d="M95 93V345H570" stroke="#64748B" stroke-width="1.6" fill="none"/>
+<text transform="translate(42 225) rotate(-90)" text-anchor="middle" font-size="14">Cognitive influence</text>
+<text x="332" y="374" text-anchor="middle" font-size="14">Time + new experience</text>
+<g fill="none" stroke-width="3.5" stroke-linecap="round">
+<path d="M95 125C178 125 195 258 320 305S490 328 570 330" stroke="#64748B"/>
+<path d="M95 285C198 285 226 205 310 170S475 106 570 103" stroke="#0D9488"/>
+<path d="M95 316C190 320 250 322 320 315S390 192 462 177S530 177 570 177" stroke="#D97706"/>
+<path d="M95 200C175 158 236 172 310 210S472 292 570 306" stroke="#7C3AED" stroke-dasharray="8 6"/>
+</g>
+<g font-size="14" font-weight="bold">
+<circle cx="596" cy="103" r="4" fill="#0D9488"/><text x="608" y="108" fill="#0D9488">Strengthening</text>
+<circle cx="596" cy="177" r="4" fill="#D97706"/><text x="608" y="182" fill="#B45309">Revival</text>
+<circle cx="596" cy="306" r="4" fill="#7C3AED"/><text x="608" y="311" fill="#6D28D9">Revision</text>
+<circle cx="596" cy="330" r="4" fill="#64748B"/><text x="608" y="335" fill="#475569">Fading</text>
+</g>
+<text x="42" y="418" fill="#475569" font-size="13">Elapsed time alone does not validate a belief; new evidence and reflection matter.</text>
+</g></svg>
