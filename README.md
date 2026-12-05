@@ -69,12 +69,40 @@ flowchart TB
 
 完整架构、上下文解放示意及实现边界参见 [ARCHITECTURE.md](ARCHITECTURE.md)。
 
+## 记忆酿造与自然演化
+
+**记忆不是信息的压缩，而是经历的转化。**
+
+```mermaid
+flowchart LR
+    B["酿造<br/>Brewing"] --> F["发酵<br/>Fermentation"]
+    F --> D["蒸馏<br/>Distillation"]
+    D --> C["沉淀<br/>Consolidation"]
+    C --> P["新的实践"]
+    P --> B
+    classDef cognition fill:#D1FAE5,stroke:#0D9488,color:#134E4A
+    classDef fermentation fill:#EDE9FE,stroke:#7C3AED,color:#4C1D95
+    class C cognition
+    class F fermentation
+```
+
+时间是认知成熟的条件，而非机械的记忆衰减系数。普通事务自然退出活跃记忆，关键事件留下强印象，经得起实践与反例检验的认知逐渐沉淀。旧经历也可能因新的理解重新获得意义。
+
+**短期与长期不是记忆的预设分类，而是自然演化的结果。**
+
+![自然记忆动力学：遗忘、强化、复苏与修正](diagrams/memory-dynamics.svg)
+
+遗忘与强化是同一个认知演化过程的不同结果。图为定性示意，非实测数据。
+
+详见 [记忆酿造循环与自然记忆动力学](LIFECYCLE.md)。
+
 ## 如何演进
 
 本项目采用对话驱动的演进方式：讨论、质疑、举反例、共同提炼认知，再将有价值的共识或未决问题提交到仓库。不是每段聊天都值得提交。宪法可以修订，技术路线保持开放。
 
 - [项目宪法](CONSTITUTION.md)
 - [自然记忆架构](ARCHITECTURE.md)
+- [记忆生命周期](LIFECYCLE.md)
 - [创始讨论与决策](ORIGINS.md)
 - [开放研究问题](OPEN-QUESTIONS.md)
 
