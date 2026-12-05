@@ -94,7 +94,40 @@ LoRA 的角色是让已内化的共同认知参与模型计算，而不必每轮
 
 认知适配仍存在参数、训练、推理和存储成本；按需查阅也会使用上下文。架构目标是减少不必要的历史文本注入，而不是宣称记忆零成本，或所有实现都能实现这一目标。
 
-## 4. 实现中立与开放问题
+## 4. 记忆酿造与自然演化
+
+**记忆不是信息的压缩，而是经历的转化。** 原始档案不因认知内化而缩水或被覆盖。
+
+```mermaid
+flowchart TB
+    E["共同经历 / 原料"]
+    E --> B["01 酿造 · Brewing<br/>对话、实践、思想碰撞"]
+    B --> F["02 发酵 · Fermentation<br/>时间、新经历、反思与反例"]
+    F --> D["03 蒸馏 · Distillation<br/>提炼因果、边界与可迁移认知"]
+    D --> C["04 沉淀 · Consolidation<br/>认知内化：LoRA 或等效机制"]
+    C --> P["新的判断与实践"]
+    P --> E
+    E --> A["原始档案：详细事件与证据"]
+    E --> I["强印象：关键事件"]
+    A -.->|"按需重新查阅"| F
+    I -.->|"相关时唤醒"| F
+    F -->|"尚未成熟"| F
+    D -.->|"发现反例，重新理解"| F
+    classDef cognition fill:#D1FAE5,stroke:#0D9488,color:#134E4A
+    classDef impression fill:#FEF3C7,stroke:#D97706,color:#78350F
+    classDef archive fill:#E2E8F0,stroke:#64748B,color:#1E293B
+    classDef fermentation fill:#EDE9FE,stroke:#7C3AED,color:#4C1D95
+    class C cognition
+    class I impression
+    class A archive
+    class F fermentation
+```
+
+酿造、发酵、蒸馏、沉淀描述认知形成的过程，而不是必须逐轮执行的摘要流水线。时间中的实践、反思、新证据与反例促成自然遗忘、强化、复苏与修正。短期与长期是自然演化的结果，而非预设分类。
+
+详见 [记忆酿造循环与自然记忆动力学](LIFECYCLE.md)。
+
+## 5. 实现中立与开放问题
 
 本项目定义记忆的职责和目标，不规定采用哪个基座、如何训练 LoRA、如何生成印象锚点，也不要求跨模型直接共享同一组权重。社区可以用不同技术实现同样的认知目标。
 
