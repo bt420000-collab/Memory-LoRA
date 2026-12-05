@@ -96,6 +96,33 @@ flowchart LR
 
 详见 [记忆酿造循环与自然记忆动力学](LIFECYCLE.md)。
 
+## 生成性记忆与记忆考古
+
+**记忆不是答案仓库，而是答案酿造术。**
+
+认知内化不仅释放上下文，还可以引导知识激活、认知组合和主动检索。记忆可以改变认知起点，但不能锁死认知终点。
+
+```mermaid
+flowchart LR
+    E["经历与事实"] -->|"记忆酿造"| C["内化认知"]
+    E --> A["档案与印象"]
+    C -->|"记忆考古"| H["历史重构候选"]
+    A --> H
+    H -->|"证据充分时"| V["查证事实"]
+    C -->|"生成性记忆"| N["新判断与行动"]
+    N --> E
+    classDef cognition fill:#D1FAE5,stroke:#0D9488,color:#134E4A
+    classDef archive fill:#E2E8F0,stroke:#64748B,color:#1E293B
+    classDef inference fill:#EDE9FE,stroke:#7C3AED,color:#4C1D95
+    class C,N cognition
+    class E,A archive
+    class H inference
+```
+
+记忆考古利用残存线索和推理重构遗忘或未完整记录的经历。有充分证据则查证，没有则保留推测属性。酿造与考古是互补过程，不意味着历史可以无损逆向恢复。
+
+详见 [生成性记忆与记忆考古](MEMORY-ARCHAEOLOGY.md)。
+
 ## 如何演进
 
 本项目采用对话驱动的演进方式：讨论、质疑、举反例、共同提炼认知，再将有价值的共识或未决问题提交到仓库。不是每段聊天都值得提交。宪法可以修订，技术路线保持开放。
@@ -103,6 +130,7 @@ flowchart LR
 - [项目宪法](CONSTITUTION.md)
 - [自然记忆架构](ARCHITECTURE.md)
 - [记忆生命周期](LIFECYCLE.md)
+- [生成性记忆与记忆考古](MEMORY-ARCHAEOLOGY.md)
 - [创始讨论与决策](ORIGINS.md)
 - [开放研究问题](OPEN-QUESTIONS.md)
 
